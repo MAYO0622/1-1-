@@ -1,0 +1,26 @@
+body{
+    background-color:
+    aliceblue;
+}
+*{
+    font-family: fantasy;
+}
+.accent{
+    background-color: 
+    white;
+}
+#introduce{
+    margin-top:60px;
+    color:blue;
+}
+#introduce{
+    color:red;
+}
+.licence{
+    list-style-type: none;
+    padding-left:10px;
+}
+#profile{
+    list-style-position: inside;
+    list-style-type: upper-roman;
+}

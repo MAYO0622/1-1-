@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'YeogiOttaeJalnan';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'BinggreIi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_one@1.0/Binggrae-Bold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+h1{
+  font-family: 'YeogiOttaeJalnan';
+}
+#head {
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 10px;
+}
+.section{
+  border: 1px solid black;
+  width: 300px;
+  height: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  box-sizing: content-box;
+  border-radius: 20px;
+  box-shadow: 2px 2ox 3px 3px gray inset;
+}
+.image{
+  width: 200px;
+  height: 200px;
+  /*border: 10px gray;*/
+  /*border-style: groove solid dashed double;*/
+  border: 1px solid gray;
+  /* border-top-style: dashed; */
+  /* border-top-left-radius: 30px; */
+  /* border-bottom-right-radius: 30px; */
+  border-radius: 50%;
+  /*border-color: red orange green blue; */
+  /* border-color: red  green ; */
+  /* border-bottom-color: red; */
+  /* border-width: 5px 10px 15px 20px;  */
+  margin:auto;
+}
+/* #cleancode{
+  margin: 10px 20px;
+}
+#namiya{
+  margin: 10px 20px 30px;
+}
+#kite{
+  margin: 10px 20px 30px 40px;
+} */
+#head{
+  background-color: rgb(255, 249, 231);
+  text-align: center;
+  padding: 10px;
+}
+.book_title{
+font-family: 'BinggreIi';
+font-size: 20px;
+text-align: center;
+font-weight: bold;
+background-color: rgb(255, 235, 120);
+padding: 5px;
+
+}
+.book_dd{
+  font-size: 15px;
+
+}
